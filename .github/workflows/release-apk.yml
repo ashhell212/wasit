@@ -16,8 +16,8 @@ jobs:
     steps:
       - name: Download APK
         run: |
-          curl -fsSL -o wasit-debug.apk "https://tmpfiles.org/dl/1798032968.40fc8f7ad40b4a84/w8A44ID8cf4Y/wasit-debug.apk"
-          echo "2da10a1199f97a8320c08b9e7519736e8195d9779d6ccf7f5f42dde7c68f7606  wasit-debug.apk" | sha256sum -c -
+          curl -fsSL -o wasit-debug.apk "https://tmpfiles.org/dl/1798056577.1ea5e8fcdff5d741/wVANm8wOrcFN/wasit-debug.apk"
+          echo "c07589e63aeb59778dc8583a7d475a1f402c138262773eeb46ec87681911ac7d  wasit-debug.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
